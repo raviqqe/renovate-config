@@ -7,7 +7,7 @@
   },
   "devDependencies": {
     "oxfmt": "^0.81.0",
-    "renovate": "^45.4.0"
+    "renovate": "^45.6.4"
   },
   "engines": {
     "node": "^26.14.0"
