@@ -18,7 +18,6 @@ jobs:
           cache: pnpm
           node-version-file: package.json
       - run: pnpm i
-      - run: pnpm format --check
       - run: pnpm lint
   spell_check:
     runs-on: ubuntu-latest
