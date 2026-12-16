@@ -1,26 +1,13 @@
 {
   "onboarding": false,
   "requireConfig": "optional",
-  "enabledManagers": ["gomod", "npm"],
+  "enabledManagers": ["npm"],
   "automerge": true,
   "minimumReleaseAge": "1 day",
-  "postUpdateOptions": ["gomodTidy", "gomodUpdateImportPaths"],
   "packageRules": [
     {
-      "matchManagers": ["!gomod"],
+      "matchPackageNames": ["*"],
       "enabled": false
-    },
-    {
-      "description": "Indirect Go modules stay disabled by default unless they provide tools.",
-      "matchManagers": ["gomod"],
-      "matchDepTypes": ["!indirect"],
-      "enabled": false
-    },
-    {
-      "description": "Renovate does not rewrite tool paths on major updates of Go modules.",
-      "matchManagers": ["gomod"],
-      "matchUpdateTypes": ["major"],
-      "automerge": false
     },
     {
       "matchDepTypes": ["engines"],
