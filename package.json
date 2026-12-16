@@ -5,7 +5,7 @@
     "lint": "biome ci && RENOVATE_X_IGNORE_RE2=true renovate-config-validator --strict org-inherited-config.json"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@raviqqe/biome-config": "^2.0.29",
     "renovate": "^45.30.2"
   },
