@@ -7,7 +7,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
     "@raviqqe/biome-config": "^2.0.29",
-    "renovate": "^45.32.4"
+    "renovate": "^45.35.2"
   },
   "engines": {
     "node": "^26.15.0"
