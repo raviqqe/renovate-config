@@ -2,7 +2,7 @@
   "name": "renovate-config",
   "version": "0.1.0",
   "scripts": {
-    "lint": "biome ci && RENOVATE_X_IGNORE_RE2=true renovate-config-validator --strict org-inherited-config.json"
+    "lint": "biome ci --error-on-warnings && RENOVATE_X_IGNORE_RE2=true renovate-config-validator --strict org-inherited-config.json"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
